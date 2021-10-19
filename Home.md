@@ -9,4 +9,6 @@ tak aby HW bol kompatibilny a pouzitelny s minimalnymi upravami
 
 spravit virtualne digitalne dvojca
 
+upravene
+
 
